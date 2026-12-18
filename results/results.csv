@@ -1,0 +1,13 @@
+id,name,state,cdd26,tmax_p95_c,trop_nights,cool_drop_c,cool_saved_kwh,cool_payback_yr,pv_kwp,pv_gen_kwh,pv_payback_yr,verdict
+nagpur,Nagpur,Maharashtra,917,37.7,71,8.5,2168,0.43,7.5,10932,3.20,solar-canopy-wins
+delhi,Delhi,Delhi NCR,940,36.7,117,8.4,2496,0.47,7.5,10377,3.98,solar-canopy-wins
+ahmedabad,Ahmedabad,Gujarat,1154,38.2,138,9.3,3274,0.44,7.5,11210,4.34,cool-roof-first
+jaipur,Jaipur,Rajasthan,892,36.8,85,8.5,2380,0.51,7.5,10719,4.07,solar-canopy-wins
+lucknow,Lucknow,Uttar Pradesh,892,36.1,117,8.3,2135,0.62,7.5,10292,4.72,cool-roof-first
+surat,Surat,Gujarat,917,35.4,136,9.3,2190,0.66,7.5,11317,4.83,cool-roof-first
+pune,Pune,Maharashtra,533,34.5,9,8.8,1299,0.73,7.5,11167,3.49,solar-canopy-wins
+hyderabad,Hyderabad,Telangana,639,34.4,37,8.5,1357,0.81,7.5,11125,4.05,solar-canopy-wins
+chennai,Chennai,Tamil Nadu,867,33.5,173,9.1,1587,0.80,7.5,11658,4.39,solar-canopy-wins
+mumbai,Mumbai,Maharashtra,646,32.7,123,9.1,1154,0.88,7.5,10975,3.86,solar-canopy-wins
+kolkata,Kolkata,West Bengal,739,33.5,141,7.2,1084,1.04,7.5,9929,4.72,cool-roof-first
+bengaluru,Bengaluru,Karnataka,273,31.1,1,8.9,526,2.29,7.5,11616,4.73,cool-roof-first
